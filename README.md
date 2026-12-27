@@ -15,7 +15,7 @@ A Retrieval-Augmented Generation (RAG) application that allows users to ask ques
 
 ## Tech Stack
 
-- Pythons
+- Python
 - PyMuPDF
 - Sentence Transformers
 - ChromaDB
@@ -24,17 +24,19 @@ A Retrieval-Augmented Generation (RAG) application that allows users to ask ques
 
 ## Project Structure
 
-rag_project/
+## Project Structure
+
+```text
+multi-pdf-rag/
 ├── documents/
-├── chroma_db/
 ├── document_loader.py
 ├── vector_store.py
 ├── rag.py
 ├── main.py
 ├── requirements.txt
-├── .env
 ├── .gitignore
 └── README.md
+```
 
 ## How It Works
 
@@ -50,8 +52,8 @@ rag_project/
 
 Clone the repository:
 
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd rag_project
+git clone https://github.com/sanketbondre18-web/multi-pdf-rag.git
+cd multi-pdf-rag
 
 Create a virtual environment:
 
